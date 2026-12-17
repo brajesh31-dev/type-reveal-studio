@@ -1,0 +1,6 @@
+# Type Reveal Studio
+
+> Browser-native typographic motion studies by Brajesh Kumar.
+
+- [Live gallery](https://brajesh31-dev.github.io/type-reveal-studio/)
+- [Reveal Text On Scroll](https://github.com/brajesh31-dev/type-reveal-studio/tree/main/reveal-text-on-scroll): accessible, scroll-reactive text effects.
