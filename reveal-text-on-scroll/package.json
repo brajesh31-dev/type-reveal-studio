@@ -1,0 +1,11 @@
+{
+  "name": "@brajesh31-dev/reveal-text-on-scroll",
+  "version": "1.0.0",
+  "description": "Browser-native text reveals with scroll scrubbing and reduced motion.",
+  "type": "module",
+  "license": "MIT",
+  "exports": { ".": "./reveal-text-on-scroll.js", "./style.css": "./reveal-text-on-scroll.css" },
+  "files": ["reveal-text-on-scroll.js", "reveal-text-on-scroll.css", "showcase.html", "full.html", "README.md", "LICENSE"],
+  "publishConfig": { "registry": "https://npm.pkg.github.com" },
+  "repository": { "type": "git", "url": "git+https://github.com/brajesh31-dev/type-reveal-studio.git", "directory": "reveal-text-on-scroll" }
+}
